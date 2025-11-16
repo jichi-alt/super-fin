@@ -1,0 +1,122 @@
+[
+  {
+    "id": "aapl",
+    "name": "Apple Inc.",
+    "ticker": "AAPL",
+    "industry": "Technology"
+  },
+  {
+    "id": "msft",
+    "name": "Microsoft Corporation",
+    "ticker": "MSFT",
+    "industry": "Technology"
+  },
+  {
+    "id": "googl",
+    "name": "Alphabet Inc.",
+    "ticker": "GOOGL",
+    "industry": "Technology"
+  },
+  {
+    "id": "amzn",
+    "name": "Amazon.com Inc.",
+    "ticker": "AMZN",
+    "industry": "Technology"
+  },
+  {
+    "id": "meta",
+    "name": "Meta Platforms Inc.",
+    "ticker": "META",
+    "industry": "Technology"
+  },
+  {
+    "id": "nvda",
+    "name": "NVIDIA Corporation",
+    "ticker": "NVDA",
+    "industry": "Technology"
+  },
+  {
+    "id": "tsla",
+    "name": "Tesla Inc.",
+    "ticker": "TSLA",
+    "industry": "Automotive"
+  },
+  {
+    "id": "nflx",
+    "name": "Netflix Inc.",
+    "ticker": "NFLX",
+    "industry": "Media"
+  },
+  {
+    "id": "jpm",
+    "name": "JPMorgan Chase & Co.",
+    "ticker": "JPM",
+    "industry": "Finance"
+  },
+  {
+    "id": "bac",
+    "name": "Bank of America Corp",
+    "ticker": "BAC",
+    "industry": "Finance"
+  },
+  {
+    "id": "gs",
+    "name": "Goldman Sachs Group",
+    "ticker": "GS",
+    "industry": "Finance"
+  },
+  {
+    "id": "ms",
+    "name": "Morgan Stanley",
+    "ticker": "MS",
+    "industry": "Finance"
+  },
+  {
+    "id": "ko",
+    "name": "The Coca-Cola Company",
+    "ticker": "KO",
+    "industry": "Consumer Goods"
+  },
+  {
+    "id": "wmt",
+    "name": "Walmart Inc.",
+    "ticker": "WMT",
+    "industry": "Retail"
+  },
+  {
+    "id": "nke",
+    "name": "Nike Inc.",
+    "ticker": "NKE",
+    "industry": "Consumer Goods"
+  },
+  {
+    "id": "mcd",
+    "name": "McDonald's Corporation",
+    "ticker": "MCD",
+    "industry": "Food Service"
+  },
+  {
+    "id": "jnj",
+    "name": "Johnson & Johnson",
+    "ticker": "JNJ",
+    "industry": "Healthcare"
+  },
+  {
+    "id": "pfe",
+    "name": "Pfizer Inc.",
+    "ticker": "PFE",
+    "industry": "Pharmaceuticals"
+  },
+  {
+    "id": "unh",
+    "name": "UnitedHealth Group",
+    "ticker": "UNH",
+    "industry": "Healthcare"
+  },
+  {
+    "id": "abt",
+    "name": "Abbott Laboratories",
+    "ticker": "ABT",
+    "industry": "Healthcare"
+  }
+]

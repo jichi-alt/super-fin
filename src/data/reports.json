@@ -1,0 +1,52 @@
+{
+  "aapl": {
+    "2024-q3": {
+      "period": "2024 Q3",
+      "reportDate": "2024-10-31",
+      "summary": {
+        "revenue": 89500000000,
+        "netIncome": 22956000000,
+        "totalAssets": 352755000000,
+        "operatingCashFlow": 26690000000,
+        "roe": 147.5,
+        "grossMargin": 43.3
+      }
+    },
+    "2024-q2": {
+      "period": "2024 Q2",
+      "reportDate": "2024-07-31",
+      "summary": {
+        "revenue": 85800000000,
+        "netIncome": 21700000000,
+        "totalAssets": 348000000000,
+        "operatingCashFlow": 25100000000,
+        "roe": 142.1,
+        "grossMargin": 44.0
+      }
+    },
+    "2024-q1": {
+      "period": "2024 Q1",
+      "reportDate": "2024-04-30",
+      "summary": {
+        "revenue": 90700000000,
+        "netIncome": 23600000000,
+        "totalAssets": 353000000000,
+        "operatingCashFlow": 24000000000,
+        "roe": 145.2,
+        "grossMargin": 44.2
+      }
+    },
+    "2023-annual": {
+      "period": "2023 Annual Report",
+      "reportDate": "2023-12-31",
+      "summary": {
+        "revenue": 383285000000,
+        "netIncome": 96995000000,
+        "totalAssets": 352755000000,
+        "operatingCashFlow": 110543000000,
+        "roe": 172.5,
+        "grossMargin": 44.1
+      }
+    }
+  }
+}
