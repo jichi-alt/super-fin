@@ -1,7 +1,5 @@
 # 智能财报对话系统
 
-一个全栈的智能财报分析对话系统，集成了 PDF 解析、LLM 对话和自动报告生成功能。
-
 ## 🎯 项目特点
 
 - **对话式交互**：像聊天一样提问，AI实时解答财报问题
@@ -46,7 +44,6 @@ chat/
 │   │   ├── company.js       # 公司数据
 │   │   └── preferences.js   # 用户偏好
 │   ├── services/            # 业务逻辑
-│   │   ├── llm.js           # OpenAI 集成
 │   │   ├── conversation.js  # 对话管理
 │   │   ├── preferences.js   # 偏好管理
 │   │   └── financial.js     # 财务数据提取
@@ -165,40 +162,6 @@ npm run dev
    - 选择分析视角（投资者/分析师/企业财务）
    - 设置风险容忍度和关注指标
 
-## 🎨 设计特点
-
-### 配色方案
-- 主色调：紫色（`#7c3aed`）- 专业、智能
-- 强调色：橙色（`#f59e0b`）- 行动、激励
-- 灰度系统：精心设计的文字和背景层级
-
-### 间距系统
-- 基于 4px 的间距单位
-- 保持视觉节奏的一致性
-
-### 字体
-- 英文：Inter
-- 中文：苹方/微软雅黑
-- 多层级字号系统（12px - 36px）
-
-## 🔧 技术栈
-
-### 前端
-- **框架**：React 18
-- **构建工具**：Vite
-- **路由**：React Router v6
-- **样式**：原生 CSS（CSS Variables）
-- **HTTP 客户端**：Fetch API
-
-### 后端
-- **运行时**：Node.js
-- **框架**：Express
-- **数据库**：SQLite (better-sqlite3)
-- **LLM**：OpenAI GPT-4
-- **PDF 解析**：pdf-parse
-- **PDF 生成**：PDFKit
-- **文件上传**：Multer
-
 ## 📦 可用命令
 
 ```bash
@@ -250,16 +213,6 @@ npm run preview
 - 查看和继续历史对话
 - 搜索和筛选功能
 
-## 🎯 MVP 完成度
-
-✅ 6个核心页面全部实现  
-✅ 完整的用户流程  
-✅ 精美的UI设计  
-✅ 交互动画效果  
-✅ Mock 数据支持  
-✅ 本地存储集成  
-✅ 响应式布局  
-
 ## 📚 文档
 
 - **[BACKEND_SETUP.md](./BACKEND_SETUP.md)** - 后端配置详细指南
@@ -294,24 +247,12 @@ npm run preview
 - 确认端口 3001 未被占用
 - 验证 `.env` 文件配置正确
 
-### API 请求失败
-- 确认后端服务器正在运行
-- 检查浏览器控制台的 CORS 错误
-- 验证 API URL 配置（`VITE_API_URL`）
-
-### OpenAI API 错误
-- 确认 API Key 有效且有余额
-- 检查网络连接
-- 查看 OpenAI 服务状态
-
-查看完整故障排除指南：[BACKEND_SETUP.md](./BACKEND_SETUP.md)
-
 ## 📄 许可
 
 MIT License
 
 ---
 
-**开发者**: Factory AI Assistant  
+**开发者**: jichi-alt
 **生成时间**: 2024-11-14  
 **版本**: 1.0.0 MVP
